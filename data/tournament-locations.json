@@ -137,6 +137,8 @@
     "https://www.start.gg/tournament/detroit-slam-dance-ii-electric-snake-boogaloo/events/deathball/brackets/2397524/3456218/overview": { "date": "2026-09-13", "city": "Warren", "state": "MI", "location": "Detroit Slam Dance" },
     "https://challonge.com/w1bik1bm": { "date": "2018-07-23", "city": "Minneapolis", "state": "MN", "location": "Up-Down" },
     "https://challonge.com/MNgatefairDeathball": { "name": "MN Gate Fair 2018", "city": "Minneapolis", "state": "MN", "location": "Up-Down" },
-    "https://challonge.com/uddeathball": { "date": "2018-12-11", "city": "Minneapolis", "state": "MN", "location": "Up-Down" }
+    "https://challonge.com/uddeathball": { "date": "2018-12-11", "city": "Minneapolis", "state": "MN", "location": "Up-Down" },
+    "https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-singles-1v1/brackets/2420681/3486393/overview": { "name": "Psychic Drive Arcade Tournaments @Youma2026 (1v1)", "city": "Detroit", "state": "MI", "location": "Youmacon" },
+    "https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-doubles-2v2-sign-up-on-site-with-to/brackets/2420683/3486395/overview": { "name": "Psychic Drive Arcade Tournaments @Youma2026 (2v2)", "date": "2026-10-31", "city": "Detroit", "state": "MI", "location": "Youmacon" }
   }
 }

@@ -67,7 +67,7 @@
     { "names": ["James Matthews"], "canonical": "James Matthews", "id": "james-freeplay" },
     { "names": ["Jaq3", "Jaq"], "canonical": "Jaq3" },
     { "names": ["Jeremy Mulhaney", "jeremy"], "canonical": "Jeremy Mulhaney" },
-    { "names": ["John Ryan", "john"], "canonical": "John Ryan" },
+    { "names": ["John Ryan"], "canonical": "John Ryan" },
     { "names": ["Josh Freeman", "Josh F", "podcastboy69", "Joshua Wade Freeman", "Joshua F"], "canonical": "Josh Freeman", "id": "josh-1203-keg" },
     { "names": ["Josh k"], "canonical": "Josh k", "id": "josh-2019-league" },
     { "names": ["LongDickJohnson"], "canonical": "doodooheadjones" },
@@ -119,7 +119,8 @@
     { "names": ["Ryan", "Ryan rismon"], "canonical": "Ryan", "id": "ryan-deathball" },
     { "names": ["Kevan S", "Kevan!"], "canonical": "Kevan S", "id": "kevan-deathball-combined" },
     { "names": ["zachaction", "Zack"], "canonical": "zachaction" },
-    { "names": ["Alex Jaspersen", "Alex J"], "canonical": "Alex Jaspersen" }
+    { "names": ["Alex Jaspersen", "Alex J"], "canonical": "Alex Jaspersen" },
+    { "names": ["Sadclown64", "SadClown"], "canonical": "Sadclown64" }
   ],
   "_splits_example": "Use when one name has been used by more than one distinct person (e.g. \"Chris\" in TX and \"Chris\" in FL). `tournaments` is a list of tournament URLs (the same keys used in challonge/tournaments.json and start.gg/tournaments.json) that belong to that specific person. Each resolution (and the optional `default`, used for any tournament not listed under a resolution) needs its own unique `id` — `canonical` can repeat the same display name across resolutions, since `id` is what actually keeps them separate. Example: { \"name\": \"Chris\", \"resolutions\": [ { \"id\": \"chris-tx\", \"canonical\": \"Chris\", \"tournaments\": [\"https://challonge.com/dbcha20190430\"] }, { \"id\": \"chris-fl\", \"canonical\": \"Chris\", \"tournaments\": [\"https://www.start.gg/tournament/deathball-leaderboard-shad-4/events/deathball-1v1-bracket/brackets/2212670/3213841/overview\"] } ], \"default\": { \"id\": \"chris-unresolved\", \"canonical\": \"Chris\" } }",
   "splits": [
@@ -542,7 +543,8 @@
     {
       "name": "Eli",
       "resolutions": [
-        { "id": "eli-sep-2026", "canonical": "Eli", "tournaments": ["https://challonge.com/matsuricondb2"] }
+        { "id": "eli-sep-2026", "canonical": "Eli", "tournaments": ["https://challonge.com/matsuricondb2"] },
+        { "id": "eli-oct-2026", "canonical": "Eli", "tournaments": ["https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-singles-1v1/brackets/2420681/3486393/overview"] }
       ],
       "default": { "id": "eli", "canonical": "Eli" }
     },
@@ -603,6 +605,13 @@
         { "id": "rachel-mar-2017", "canonical": "Rachel", "tournaments": ["paper://first-ever-deathball-tournament-2017-03-05"] }
       ],
       "default": { "id": "rachel maria", "canonical": "Rachel Maria" }
+    },
+    {
+      "name": "John",
+      "resolutions": [
+        { "id": "john-oct-2026", "canonical": "John", "tournaments": ["https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-singles-1v1/brackets/2420681/3486393/overview"] }
+      ],
+      "default": { "id": "john ryan", "canonical": "John Ryan" }
     }
   ],
   "_hidden_example": "Raw names listed here are dropped entirely: matches involving them are skipped (not counted as a win/loss for either side), and they never appear as a player.",

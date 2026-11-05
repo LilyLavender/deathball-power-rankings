@@ -8,3 +8,5 @@ https://www.start.gg/tournament/yomi-158/events/wednesday-unwind-deathball/brack
 https://www.start.gg/tournament/yomi-162/events/wednesday-unwind-deathball-free-to-join/brackets/1773284/2627178/overview
 https://www.start.gg/tournament/io-4player-deathball-cab/events/4-player-tournament/brackets/2371889/3422948/overview
 https://www.start.gg/tournament/detroit-slam-dance-ii-electric-snake-boogaloo/events/deathball/brackets/2397524/3456218/overview
+https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-singles-1v1/brackets/2420681/3486393/overview
+https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-doubles-2v2-sign-up-on-site-with-to/brackets/2420683/3486395/overview

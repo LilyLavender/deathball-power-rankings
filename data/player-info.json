@@ -201,7 +201,6 @@
     "Gunstar Green": { "city": "Granada Hills", "state": "CA", "country": "United States" },
     "Hackakat": { "color": "purple" },
     "Hellman": { "city": "Dallas/Fort Worth", "state": "TX", "country": "United States" },
-    "helm": { "state": "MI", "country": "United States" },
     "HeartOfOak": { "state": "IL", "country": "United States" },
     "Heather Davis": { "city": "Charlotte", "state": "NC", "country": "United States" },
     "hlemke": { "city": "Minneapolis", "state": "MN", "country": "United States" },
@@ -239,7 +238,6 @@
     "joe-dbjax": { "city": "Jacksonville", "state": "FL", "country": "United States" },
     "joe-finale": { "city": "Dallas/Fort Worth", "state": "TX", "country": "United States" },
     "joe-talon": { "city": "Dallas/Fort Worth", "state": "TX", "country": "United States" },
-    "joe-youma": { "state": "MI", "country": "United States" },
     "Joe w": { "city": "Chattanooga", "state": "TN", "country": "United States" },
     "Joey": { "city": "Dallas/Fort Worth", "state": "TX", "country": "United States" },
     "John Ryan": { "city": "Jacksonville", "state": "FL", "country": "United States" },
@@ -259,7 +257,6 @@
     "Josh k": { "city": "Chattanooga", "state": "TN", "country": "United States" },
     "Joshua": { "city": "Dallas/Fort Worth", "state": "TX", "country": "United States" },
     "josiah": { "city": "Jacksonville", "state": "FL", "country": "United States" },
-    "Jubi": { "state": "MI", "country": "United States" },
     "Julius": { "city": "Dallas/Fort Worth", "state": "TX", "country": "United States" },
     "June": { "city": "Dallas/Fort Worth", "state": "TX", "country": "United States" },
     "just_defend": { "city": "Chattanooga", "state": "TN", "country": "United States" },
@@ -273,7 +270,6 @@
     "Kasi White": { "city": "Maple Grove", "state": "MN", "country": "United States" },
     "Kate": { "city": "Jacksonville", "state": "FL", "country": "United States" },
     "Kayla": { "city": "Minneapolis", "state": "MN", "country": "United States" },
-    "KeifDunes": { "state": "MI", "country": "United States" },
     "Keli": { "city": "Minneapolis", "state": "MN", "country": "United States" },
     "Kelly": { "city": "Minneapolis", "state": "MN", "country": "United States" },
     "Kelly p": { "city": "Chattanooga", "state": "TN", "country": "United States" },
@@ -383,7 +379,6 @@
     "Payton": { "city": "Dallas/Fort Worth", "state": "TX", "country": "United States" },
     "Penney": { "city": "Chattanooga", "state": "TN", "country": "United States" },
     "phillanomatry": { "city": "Minneapolis", "state": "MN", "country": "United States" },
-    "PJ": { "state": "MI", "country": "United States" },
     "Plantyraid": { "city": "Dallas/Fort Worth", "state": "TX", "country": "United States" },
     "Pops": { "city": "Detroit", "state": "MI", "country": "United States" },
     "Proteus": { "city": "Denton", "state": "TX", "country": "United States" },
@@ -468,7 +463,6 @@
     "Tim": { "city": "Jacksonville", "state": "FL", "country": "United States" },
     "TJ": { "city": "Chattanooga", "state": "TN", "country": "United States" },
     "todd-icc": { "city": "Fort Lauderdale", "state": "FL", "country": "United States" },
-    "Tomy": { "state": "MI", "country": "United States" },
     "tony-mpls": { "city": "Minneapolis", "state": "MN", "country": "United States" },
     "tony-jax": { "city": "Jacksonville", "state": "FL", "country": "United States" },
     "Travis": { "city": "Chattanooga", "state": "TN", "country": "United States" },
@@ -588,6 +582,8 @@
     "Stabs": { "city": "Minneapolis", "state": "MN" },
     "kevin-dec-2018": { "city": "Minneapolis", "state": "MN" },
     "Mark L": { "city": "Minneapolis", "state": "MN" },
-    "Quintin": { "city": "Minneapolis", "state": "MN" }
+    "Quintin": { "city": "Minneapolis", "state": "MN" },
+    "Shaq": { "city": "Detroit", "state": "MI" },
+    "RandoRat": { "city": "Royal Oak", "state": "MI" }
   }
 }
