@@ -2019,6 +2019,9 @@ function buildPlayerRows(players, tournamentMetaByUrl, lastActiveById) {
         // none (unknown location, or a country with no state-level data);
         // country-level filtering goes through `country` above instead.
         locationKey: stateKeyFor(info.state),
+        // Raw alternate spellings, only used as hidden search text on the
+        // Players tab (see searchExtraAttr).
+        aliases: aliasesUsed(p),
         tournaments: [...p.tournaments.entries()].map(([url, label]) => ({
           url,
           label,
@@ -2597,13 +2600,29 @@ ${cards}
 </div>`;
 }
 
+// Table search (Players + Tournaments tabs). The client matcher (rowSearchText
+// in generate_output.js) reads the visible text of the columns listed in the
+// table's data-search-cols, plus this data-search attribute -- which therefore
+// only carries what the row doesn't already display (aliases, full region and
+// country names), so the tournament list isn't duplicated into every row.
+function searchExtraAttr(parts) {
+  const text = [...new Set(parts.filter(Boolean))].join(' ');
+  return text ? ` data-search="${escapeHtml(text)}"` : '';
+}
+
+function searchBoxHtml(placeholder) {
+  return `<label class="search-label">Search:
+      <span class="table-search"><input type="search" class="table-search-input" placeholder="${escapeHtml(placeholder)}" autocomplete="off" spellcheck="false"><button type="button" class="table-search-clear" aria-label="Clear search" hidden>&times;</button></span>
+    </label>`;
+}
+
 function writeHtml(playerRows, allTournaments, rankingRows, mapRegions, mapAllPlayers, mapAllTournaments, rankingHistory, doublesTeams) {
   const playerTableRows = playerRows.map((p) => {
     const tournamentLinks = p.tournaments
       .map((t) => `<a href="tournaments/${escapeHtml(t.slug)}.html"${t.location ? ` title="${escapeHtml(t.location)}"` : ''}>${escapeHtml(t.label)}</a>`)
       .join(', ');
     const nameCell = playerHref(p.id, '') ? `<a href="${escapeHtml(playerHref(p.id, ''))}">${escapeHtml(p.name)}</a>` : escapeHtml(p.name);
-    return `<tr${locationDataAttrs(p)}>
+    return `<tr${locationDataAttrs(p)}${searchExtraAttr([...p.aliases, STATE_NAMES[p.state], p.country])}>
       <td>${nameCell}</td>
       <td data-sort="${escapeHtml(p.locationSort)}" class="col-location">${p.flag ? `<img class="loc-flag" src="${escapeHtml(p.flag.src)}" title="${escapeHtml(p.flag.title)}" alt="${escapeHtml(p.flag.title)}">` : ''}${escapeHtml(p.location)}</td>
       <td class="numeric" data-sort="${p.wins}">${p.wins}</td>
@@ -2674,7 +2693,7 @@ function writeHtml(playerRows, allTournaments, rankingRows, mapRegions, mapAllPl
 
   const tournamentTableRows = [...allTournaments]
     .sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.dateOrder || 0) - (a.dateOrder || 0))
-    .map((t) => `<tr>
+    .map((t) => `<tr${searchExtraAttr([STATE_NAMES[stateKeyFor(t.state)]])}>
       <td><a href="tournaments/${escapeHtml(t.slug)}.html">${escapeHtml(t.label)}</a>${externalUrlFor(t) ? `<a class="ext-link" href="${escapeHtml(externalUrlFor(t))}" target="_blank" rel="noopener" title="View original">&#8599;</a>` : ''}${t.isDoubles ? ' <span class="doubles-pill">Doubles</span>' : ''}</td>
       <td data-sort="${t.date}">${escapeHtml(t.date)}</td>
       <td>${locationHtml(t.locationDisplay)}</td>
@@ -2870,6 +2889,7 @@ ${buildEventsTabHtml(upcomingEvents)}
 
 <div id="players-tab" class="tab-panel">
   <div class="tab-controls">
+    ${searchBoxHtml('Name, location, tournament')}
     <label>Location:
       <select class="state-filter-select">
         <option value="">All locations</option>
@@ -2879,7 +2899,7 @@ ${buildEventsTabHtml(upcomingEvents)}
     ${csvDownloadButtonHtml('players', 'deathball-players', false)}
   </div>
   <div class="table-wrap">
-  <table data-sortable>
+  <table data-sortable data-search-cols="0,1,8">
     <thead>
       <tr>
         <th data-type="string" class="sorted-asc">Player</th>
@@ -2898,15 +2918,17 @@ ${playerTableRows}
     </tbody>
   </table>
   </div>
+  <p class="search-empty" hidden>No players match that search.</p>
 </div>
 
 <div id="tournaments-tab" class="tab-panel">
   <div class="tab-controls">
+    ${searchBoxHtml('Name or location')}
     <span id="count">${allTournaments.length} tournaments. Click a column header to sort.</span>
     ${csvDownloadButtonHtml('tournaments', 'deathball-tournaments', false)}
   </div>
   <div class="table-wrap">
-  <table data-sortable>
+  <table data-sortable data-search-cols="0,2">
     <thead>
       <tr>
         <th data-type="string">Tournament</th>
@@ -2922,6 +2944,7 @@ ${tournamentTableRows}
     </tbody>
   </table>
   </div>
+  <p class="search-empty" hidden>No tournaments match that search.</p>
 </div>
 
 <div id="doubles-tab" class="tab-panel">

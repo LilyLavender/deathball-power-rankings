@@ -137,6 +137,15 @@ a:hover { text-decoration: underline; }
 }
 .filter-count, .ranking-count { color: #555; font-size: 0.9rem; font-weight: 500; }
 #count { color: #555; font-size: 0.9rem; margin-bottom: 1rem; }
+.table-search { position: relative; display: inline-flex; min-width: 0; }
+.table-search-input { width: 15rem; max-width: 100%; box-sizing: border-box; background-color: #111; color: #f0f0f0; border: 1px solid #333; border-radius: 3px; padding: 0.32rem 1.7rem 0.32rem 0.7rem; font-family: 'Rajdhani', sans-serif; font-size: 0.95rem; font-weight: 600; letter-spacing: 0; text-transform: none; line-height: normal; transition: border-color 150ms, background-color 150ms; appearance: none; -webkit-appearance: none; color-scheme: dark; }
+.table-search-input::placeholder { color: #555; font-weight: 500; }
+.table-search-input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+.table-search-input:hover { border-color: #555; background-color: #161616; }
+.table-search-input:focus { outline: none; border-color: #3eff8b; }
+.table-search-clear { position: absolute; right: 0.15rem; top: 50%; transform: translateY(-50%); background: none; border: none; color: #888; font-size: 1.15rem; line-height: 1; padding: 0.1rem 0.4rem; cursor: pointer; }
+.table-search-clear:hover, .table-search-clear:focus-visible { color: #3eff8b; outline: none; }
+.search-empty { color: #555; font-size: 0.95rem; font-weight: 500; margin: 1rem 0 0; }
 .view-toggle { display: flex; gap: 0; background: #111; border: 1px solid #333; border-radius: 3px; padding: 2px; flex-shrink: 0; position: relative; }
 .view-toggle-indicator { position: absolute; top: 2px; bottom: 2px; background: #3eff8b; border-radius: 2px; transition: left 200ms ease, width 200ms ease; }
 .view-btn, .delta-btn { position: relative; z-index: 1; background: none; border: none; color: #555; font-family: 'Rajdhani', sans-serif; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 0.85rem; border-radius: 2px; cursor: pointer; transition: color 150ms; }
@@ -683,6 +692,9 @@ body.card-purple { background: radial-gradient(ellipse at 20% 0%, rgba(40, 0, 70
 .map-svg { touch-action: none; }
 @media (max-width: 700px) {
   h1 { font-size: 1.1rem; }
+  .tab-controls .search-label { width: 100%; }
+  .search-label .table-search { flex: 1 1 0; }
+  .search-label .table-search-input { width: 100%; font-size: 16px; }
   .tabs-toggle { display: flex; align-items: center; justify-content: center; background: none; border: none; padding: 0; color: #ccc; cursor: pointer; flex-shrink: 0; }
   .tabs-toggle:hover { color: #3eff8b; }
   .tabs-toggle-icon { width: 20px; height: 20px; }

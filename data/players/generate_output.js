@@ -337,6 +337,18 @@ a:hover { text-decoration: underline; }
 }
 .filter-count, .ranking-count { color: #555; font-size: 0.9rem; font-weight: 500; }
 #count { color: #555; font-size: 0.9rem; margin-bottom: 1rem; }
+/* Table search box (Players + Tournaments tabs). Styled to sit beside the
+   custom dropdown triggers; the clear button is our own because Firefox
+   draws none for a search input, so the native WebKit one is hidden. */
+.table-search { position: relative; display: inline-flex; min-width: 0; }
+.table-search-input { width: 15rem; max-width: 100%; box-sizing: border-box; background-color: #111; color: #f0f0f0; border: 1px solid #333; border-radius: 3px; padding: 0.32rem 1.7rem 0.32rem 0.7rem; font-family: 'Rajdhani', sans-serif; font-size: 0.95rem; font-weight: 600; letter-spacing: 0; text-transform: none; line-height: normal; transition: border-color 150ms, background-color 150ms; appearance: none; -webkit-appearance: none; color-scheme: dark; }
+.table-search-input::placeholder { color: #555; font-weight: 500; }
+.table-search-input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+.table-search-input:hover { border-color: #555; background-color: #161616; }
+.table-search-input:focus { outline: none; border-color: #3eff8b; }
+.table-search-clear { position: absolute; right: 0.15rem; top: 50%; transform: translateY(-50%); background: none; border: none; color: #888; font-size: 1.15rem; line-height: 1; padding: 0.1rem 0.4rem; cursor: pointer; }
+.table-search-clear:hover, .table-search-clear:focus-visible { color: #3eff8b; outline: none; }
+.search-empty { color: #555; font-size: 0.95rem; font-weight: 500; margin: 1rem 0 0; }
 .view-toggle { display: flex; gap: 0; background: #111; border: 1px solid #333; border-radius: 3px; padding: 2px; flex-shrink: 0; position: relative; }
 /* Same sliding-indicator treatment as .tab-underline above, but as a filled
    pill behind the buttons rather than a line under them (positioned/sized
@@ -1336,6 +1348,11 @@ body.card-purple { background: radial-gradient(ellipse at 20% 0%, rgba(40, 0, 70
 .map-svg { touch-action: none; }
 @media (max-width: 700px) {
   h1 { font-size: 1.1rem; }
+  /* Search box takes its own full-width row; 16px keeps iOS from zooming
+     the page when the input is focused. */
+  .tab-controls .search-label { width: 100%; }
+  .search-label .table-search { flex: 1 1 0; }
+  .search-label .table-search-input { width: 100%; font-size: 16px; }
   /* Hamburger replaces the full tab row -- six tabs (Power Rankings/Players/
      Tournaments/Doubles/Map/Events) don't fit a phone width even scrolled --
      as a plain white icon next to the page title (no button box), matching
@@ -1981,8 +1998,99 @@ ${INFO_TIPS_JS}
     if (select.options[0]) select.options[0].dataset.label = select.options[0].textContent;
   }
 
+  // Table search (Players + Tournaments tabs). A row's search text is the
+  // visible text of the columns named in its table's data-search-cols plus
+  // the row's own data-search extras (aliases, full region/country names --
+  // see searchExtraAttr in aggregate_players.js), lowercased with accents
+  // stripped, and cached on the row. A query matches when every one of its
+  // whitespace-separated words appears somewhere in that text.
+  function normalizeSearch(s) {
+    return (s || '').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
+  }
+
+  function rowSearchText(row) {
+    if (row._searchText == null) {
+      const table = row.closest('table');
+      const cols = ((table && table.dataset.searchCols) || '').split(',').filter(Boolean);
+      const parts = cols.map((i) => (row.cells[+i] ? row.cells[+i].textContent : ''));
+      parts.push(row.dataset.search || '');
+      row._searchText = normalizeSearch(parts.join(' '));
+    }
+    return row._searchText;
+  }
+
+  function searchWords(panel) {
+    const input = panel.querySelector('.table-search-input');
+    return input ? normalizeSearch(input.value).split(/\\s+/).filter(Boolean) : [];
+  }
+
+  function rowMatchesSearch(row, words) {
+    if (!words.length) return true;
+    const text = rowSearchText(row);
+    return words.every((w) => text.includes(w));
+  }
+
+  function updateSearchEmpty(panel, words, visible) {
+    const empty = panel.querySelector('.search-empty');
+    if (empty) empty.hidden = !(words.length && visible === 0);
+  }
+
+  // Wires a panel's search box to its own apply function: live filtering on
+  // input, Escape or the clear button to reset.
+  function wireSearchInput(panel, apply) {
+    const input = panel.querySelector('.table-search-input');
+    if (!input) return;
+    const clearBtn = panel.querySelector('.table-search-clear');
+    const refresh = () => {
+      if (clearBtn) clearBtn.hidden = !input.value;
+      apply();
+    };
+    input.addEventListener('input', refresh);
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && input.value) {
+        e.preventDefault();
+        input.value = '';
+        refresh();
+      }
+    });
+    if (clearBtn) {
+      clearBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        input.value = '';
+        refresh();
+        input.focus();
+      });
+    }
+    // A reload can restore the previous query into the input.
+    if (input.value) refresh();
+  }
+
+  // The Tournaments tab has no other filters, so it gets its own small
+  // apply function instead of going through applyFilters.
+  function initTournamentSearch() {
+    const panel = document.getElementById('tournaments-tab');
+    const tbody = panel && panel.querySelector('table tbody');
+    if (!tbody) return;
+    const countEl = panel.querySelector('#count');
+    wireSearchInput(panel, () => {
+      const words = searchWords(panel);
+      let visible = 0;
+      for (const row of tbody.rows) {
+        const show = rowMatchesSearch(row, words);
+        row.hidden = !show;
+        if (show) visible++;
+      }
+      if (countEl) {
+        countEl.textContent = (words.length ? visible + ' of ' + tbody.rows.length : tbody.rows.length)
+          + ' tournaments. Click a column header to sort.';
+      }
+      updateSearchEmpty(panel, words, visible);
+    });
+  }
+
   function applyFilters(panel) {
-    const minGames = parseInt(panel.querySelector('.min-games-select')?.value || '0', 10);
+    const words = searchWords(panel);
+    const minGames =parseInt(panel.querySelector('.min-games-select')?.value || '0', 10);
     const maxRdVal = panel.querySelector('.max-rd-select')?.value || 'Infinity';
     const maxRd = maxRdVal === 'Infinity' ? Infinity : parseFloat(maxRdVal);
     // Location filter value is '' (all), 'c:<country>' or 'r:<region abbr>'
@@ -2012,6 +2120,7 @@ ${INFO_TIPS_JS}
       const rd = parseFloat(el.dataset.rd || '0');
       if (minGames && games < minGames) continue;
       if (maxRd !== Infinity && rd > maxRd) continue;
+      if (words.length && !rowMatchesSearch(el, words)) continue;
       const rowCountry = el.dataset.country || '';
       const rowState = el.dataset.state || '';
       countryCounts.set(rowCountry, (countryCounts.get(rowCountry) || 0) + 1);
@@ -2039,7 +2148,7 @@ ${INFO_TIPS_JS}
         const rd = parseFloat(row.dataset.rd || '0');
         const passesMinMax = (!minGames || games >= minGames) && (maxRd === Infinity || rd <= maxRd);
         const passesState = !location || (row.dataset[locationAttr] || '') === location;
-        const show = passesMinMax && passesState;
+        const show = passesMinMax && passesState && rowMatchesSearch(row, words);
         row.hidden = !show;
         if (isRankingsTab) {
           const meetsDefaults = games >= DEFAULT_MIN_GAMES && rd <= DEFAULT_MAX_RD;
@@ -2086,8 +2195,10 @@ ${INFO_TIPS_JS}
       // visible view — grid mode has no columns to click.
       const table = panel.querySelector('table');
       const tableVisible = !grid || !table || table.style.display !== 'none';
-      countEl.textContent = visible + ' ' + noun + (tableVisible ? '. Click a column header to sort.' : '.');
+      const total = words.length && tbody ? ' of ' + tbody.rows.length : '';
+      countEl.textContent = visible + total + ' ' + noun + (tableVisible ? '. Click a column header to sort.' : '.');
     }
+    updateSearchEmpty(panel, words, visible);
   }
 
   function fitText(el, maxPx, minPx) {
@@ -3574,6 +3685,7 @@ ${INFO_TIPS_JS}
     panel.querySelectorAll('.min-games-select, .max-rd-select, .state-filter-select').forEach((el) => {
       el.addEventListener('change', () => applyFilters(panel));
     });
+    wireSearchInput(panel, () => applyFilters(panel));
     enableViewToggle(panel);
     enableRankDeltaToggle(panel);
     document.fonts.ready.then(() => fitCardNames(panel));
@@ -3629,6 +3741,7 @@ ${INFO_TIPS_JS}
   enableOptionsToggle();
   initPanel('players-tab');
   initPanel('rankings-tab');
+  initTournamentSearch();
   enhanceDropdowns();
   enableCsvDownloadButtons();
   enableMapToggle(document.getElementById('map-tab'));

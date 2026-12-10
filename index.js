@@ -279,8 +279,81 @@
     addGroup('Region', [...regionCounts].sort(byCountThenName(regionName)), 'r:', regionName, (r) => (LOCATION_FILTER.regions[r] || {}).flag);
     if (select.options[0]) select.options[0].dataset.label = select.options[0].textContent;
   }
+  function normalizeSearch(s) {
+    return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+  function rowSearchText(row) {
+    if (row._searchText == null) {
+      const table = row.closest('table');
+      const cols = ((table && table.dataset.searchCols) || '').split(',').filter(Boolean);
+      const parts = cols.map((i) => (row.cells[+i] ? row.cells[+i].textContent : ''));
+      parts.push(row.dataset.search || '');
+      row._searchText = normalizeSearch(parts.join(' '));
+    }
+    return row._searchText;
+  }
+  function searchWords(panel) {
+    const input = panel.querySelector('.table-search-input');
+    return input ? normalizeSearch(input.value).split(/\s+/).filter(Boolean) : [];
+  }
+  function rowMatchesSearch(row, words) {
+    if (!words.length) return true;
+    const text = rowSearchText(row);
+    return words.every((w) => text.includes(w));
+  }
+  function updateSearchEmpty(panel, words, visible) {
+    const empty = panel.querySelector('.search-empty');
+    if (empty) empty.hidden = !(words.length && visible === 0);
+  }
+  function wireSearchInput(panel, apply) {
+    const input = panel.querySelector('.table-search-input');
+    if (!input) return;
+    const clearBtn = panel.querySelector('.table-search-clear');
+    const refresh = () => {
+      if (clearBtn) clearBtn.hidden = !input.value;
+      apply();
+    };
+    input.addEventListener('input', refresh);
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && input.value) {
+        e.preventDefault();
+        input.value = '';
+        refresh();
+      }
+    });
+    if (clearBtn) {
+      clearBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        input.value = '';
+        refresh();
+        input.focus();
+      });
+    }
+    if (input.value) refresh();
+  }
+  function initTournamentSearch() {
+    const panel = document.getElementById('tournaments-tab');
+    const tbody = panel && panel.querySelector('table tbody');
+    if (!tbody) return;
+    const countEl = panel.querySelector('#count');
+    wireSearchInput(panel, () => {
+      const words = searchWords(panel);
+      let visible = 0;
+      for (const row of tbody.rows) {
+        const show = rowMatchesSearch(row, words);
+        row.hidden = !show;
+        if (show) visible++;
+      }
+      if (countEl) {
+        countEl.textContent = (words.length ? visible + ' of ' + tbody.rows.length : tbody.rows.length)
+          + ' tournaments. Click a column header to sort.';
+      }
+      updateSearchEmpty(panel, words, visible);
+    });
+  }
   function applyFilters(panel) {
-    const minGames = parseInt(panel.querySelector('.min-games-select')?.value || '0', 10);
+    const words = searchWords(panel);
+    const minGames =parseInt(panel.querySelector('.min-games-select')?.value || '0', 10);
     const maxRdVal = panel.querySelector('.max-rd-select')?.value || 'Infinity';
     const maxRd = maxRdVal === 'Infinity' ? Infinity : parseFloat(maxRdVal);
     const locationValue = panel.querySelector('.state-filter-select')?.value || '';
@@ -300,6 +373,7 @@
       const rd = parseFloat(el.dataset.rd || '0');
       if (minGames && games < minGames) continue;
       if (maxRd !== Infinity && rd > maxRd) continue;
+      if (words.length && !rowMatchesSearch(el, words)) continue;
       const rowCountry = el.dataset.country || '';
       const rowState = el.dataset.state || '';
       countryCounts.set(rowCountry, (countryCounts.get(rowCountry) || 0) + 1);
@@ -323,7 +397,7 @@
         const rd = parseFloat(row.dataset.rd || '0');
         const passesMinMax = (!minGames || games >= minGames) && (maxRd === Infinity || rd <= maxRd);
         const passesState = !location || (row.dataset[locationAttr] || '') === location;
-        const show = passesMinMax && passesState;
+        const show = passesMinMax && passesState && rowMatchesSearch(row, words);
         row.hidden = !show;
         if (isRankingsTab) {
           const meetsDefaults = games >= DEFAULT_MIN_GAMES && rd <= DEFAULT_MAX_RD;
@@ -365,8 +439,10 @@
       const noun = isRankingsTab ? 'players ranked' : 'unique players';
       const table = panel.querySelector('table');
       const tableVisible = !grid || !table || table.style.display !== 'none';
-      countEl.textContent = visible + ' ' + noun + (tableVisible ? '. Click a column header to sort.' : '.');
+      const total = words.length && tbody ? ' of ' + tbody.rows.length : '';
+      countEl.textContent = visible + total + ' ' + noun + (tableVisible ? '. Click a column header to sort.' : '.');
     }
+    updateSearchEmpty(panel, words, visible);
   }
   function fitText(el, maxPx, minPx) {
     el.style.fontSize = maxPx + 'px';
@@ -1505,6 +1581,7 @@
     panel.querySelectorAll('.min-games-select, .max-rd-select, .state-filter-select').forEach((el) => {
       el.addEventListener('change', () => applyFilters(panel));
     });
+    wireSearchInput(panel, () => applyFilters(panel));
     enableViewToggle(panel);
     enableRankDeltaToggle(panel);
     document.fonts.ready.then(() => fitCardNames(panel));
@@ -1542,6 +1619,7 @@
   enableOptionsToggle();
   initPanel('players-tab');
   initPanel('rankings-tab');
+  initTournamentSearch();
   enhanceDropdowns();
   enableCsvDownloadButtons();
   enableMapToggle(document.getElementById('map-tab'));
