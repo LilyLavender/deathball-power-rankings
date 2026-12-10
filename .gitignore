@@ -1,6 +1,9 @@
+# Secrets
 .env
-.claude/
-CLAUDE.md
+
+# Dependencies
+node_modules/
+
+# Development
 development/
 Todo.md
-node_modules/

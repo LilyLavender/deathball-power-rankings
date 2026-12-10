@@ -139,6 +139,8 @@
     "https://challonge.com/MNgatefairDeathball": { "name": "MN Gate Fair 2018", "city": "Minneapolis", "state": "MN", "location": "Up-Down" },
     "https://challonge.com/uddeathball": { "date": "2018-12-11", "city": "Minneapolis", "state": "MN", "location": "Up-Down" },
     "https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-singles-1v1/brackets/2420681/3486393/overview": { "name": "Psychic Drive Arcade Tournaments @Youma2026 (1v1)", "city": "Detroit", "state": "MI", "location": "Youmacon" },
-    "https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-doubles-2v2-sign-up-on-site-with-to/brackets/2420683/3486395/overview": { "name": "Psychic Drive Arcade Tournaments @Youma2026 (2v2)", "date": "2026-10-31", "city": "Detroit", "state": "MI", "location": "Youmacon" }
+    "https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-doubles-2v2-sign-up-on-site-with-to/brackets/2420683/3486395/overview": { "name": "Psychic Drive Arcade Tournaments @Youma2026 (2v2)", "date": "2026-10-31", "city": "Detroit", "state": "MI", "location": "Youmacon" },
+    "https://challonge.com/KidsDeathball": { "state": "TX", "location": "Free Play" },
+    "https://challonge.com/tj79jpnp": { "name": "Trial Abilene Tournament!", "date": "2026-11-14", "city": "Abilene", "state": "TX", "location": "Free Play" }
   }
 }

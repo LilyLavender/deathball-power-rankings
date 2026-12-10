@@ -584,6 +584,21 @@
     "Mark L": { "city": "Minneapolis", "state": "MN" },
     "Quintin": { "city": "Minneapolis", "state": "MN" },
     "Shaq": { "city": "Detroit", "state": "MI" },
-    "RandoRat": { "city": "Royal Oak", "state": "MI" }
+    "RandoRat": { "city": "Royal Oak", "state": "MI" },
+    "Jacarri": { "state": "TX" },
+    "Kendrick": { "state": "TX" },
+    "jacob-jun-2025": { "state": "TX" },
+    "jack-jun-2025": { "state": "TX" },
+    "Khalil": { "state": "TX" },
+    "Gene1": { "state": "TX" },
+    "Gen2": { "state": "TX" },
+    "Bailey": { "state": "TX" },
+    "Declan": { "state": "TX" },
+    "Rush": { "state": "TX" },
+    "Liv": { "state": "TX" },
+    "ethan-nov-2026": { "state": "TX" },
+    "christian-nov-2026": { "state": "TX" },
+    "Gabby": { "state": "TX" },
+    "Holly": { "state": "TX" }
   }
 }

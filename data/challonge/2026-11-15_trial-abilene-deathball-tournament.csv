@@ -1,0 +1,23 @@
+Match Identifier,Top Player Prefix,Top Player Name,Top Player Stocks,Top Player Character,Top Player Character IDs,Top Player DQ,Bottom Player Prefix,Bottom Player Name,Bottom Player Stocks,Bottom Player Character,Bottom Player Character IDs,Bottom Player DQ
+A,,Liv,0,,,false,,Ethan,1,,,false
+B,,Bailey,0,,,false,,Holly,1,,,false
+C,,Rush,0,,,false,,Christian,1,,,false
+D,,Declan,0,,,false,,Gabby,1,,,false
+E,,Holder3,0,,,false,,Ethan,1,,,false
+F,,Holder2,0,,,false,,Holly,1,,,false
+G,,Holder4,0,,,false,,Christian,1,,,false
+H,,Holder1,0,,,false,,Gabby,1,,,false
+I,,Ethan,1,,,false,,Holly,0,,,false
+J,,Christian,1,,,false,,Gabby,0,,,false
+K,,Ethan,0,,,false,,Christian,1,,,false
+N,,Holder1,0,,,false,,Liv,1,,,false
+O,,Holder4,0,,,false,,Bailey,1,,,false
+P,,Holder2,0,,,false,,Rush,1,,,false
+Q,,Holder3,0,,,false,,Declan,1,,,false
+R,,Liv,1,,,false,,Bailey,0,,,false
+S,,Rush,1,,,false,,Declan,0,,,false
+T,,Holly,0,,,false,,Liv,1,,,false
+U,,Gabby,1,,,false,,Rush,0,,,false
+V,,Liv,1,,,false,,Gabby,0,,,false
+W,,Ethan,0,,,false,,Liv,1,,,false
+L,,Christian,1,,,false,,Liv,0,,,false

@@ -4,6 +4,7 @@ Need to add:
 
 - get paper tours from Ross
 - reached out to I/O about 2024 tournament, waiting to hear back
+- https://challonge.com/qqmxmtaa <- Game-O-Rama 07/15, link doesn't work, not on archive.org
 
 Need to confirm if actually DeathBall:
 

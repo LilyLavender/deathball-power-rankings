@@ -28,7 +28,7 @@
     { "names": ["Eduardo2332", "Eduardo Gabriel Martinez Banda", "Eduardo"], "canonical": "Eduardo" },
     { "names": ["Mosspassion", "nickyD"], "canonical": "Mosspassion" },
     { "names": ["Scott Wilkewitz", "Scott W."], "canonical": "Scott Wilkewitz" },
-    { "names": ["SliceFury", "NotNormalProductions", "Ethan", "Ethan Bouchard"], "canonical": "SliceFury" },
+    { "names": ["SliceFury", "NotNormalProductions", "Ethan Bouchard"], "canonical": "SliceFury" },
     { "names": ["spoom", "Spoom"], "canonical": "Spoom" },
     { "names": ["tcarsonj", "TJ Carson"], "canonical": "tcarsonj" },
     { "names": ["andrewrobk", "Turbo"], "canonical": "andrewrobk" },
@@ -581,7 +581,8 @@
     {
       "name": "Jack",
       "resolutions": [
-        { "id": "jack j", "canonical": "Jack J", "tournaments": ["https://challonge.com/uddeathball"] }
+        { "id": "jack j", "canonical": "Jack J", "tournaments": ["https://challonge.com/uddeathball"] },
+        { "id": "jack-jun-2025", "canonical": "Jack", "tournaments": ["https://challonge.com/KidsDeathball"] }
       ],
       "default": { "id": "jack", "canonical": "jack" }
     },
@@ -612,8 +613,29 @@
         { "id": "john-oct-2026", "canonical": "John", "tournaments": ["https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-singles-1v1/brackets/2420681/3486393/overview"] }
       ],
       "default": { "id": "john ryan", "canonical": "John Ryan" }
+    },
+    {
+      "name": "Jacob",
+      "resolutions": [
+        { "id": "jacob-jun-2025", "canonical": "Jacob", "tournaments": ["https://challonge.com/KidsDeathball"] }
+      ],
+      "default": { "id": "jacob", "canonical": "Jacob" }
+    },
+    {
+      "name": "Ethan",
+      "resolutions": [
+        { "id": "ethan-nov-2026", "canonical": "Ethan", "tournaments": ["https://challonge.com/tj79jpnp"] }
+      ],
+      "default": { "id": "slicefury", "canonical": "SliceFury" }
+    },
+    {
+      "name": "Christian",
+      "resolutions": [
+        { "id": "christian-nov-2026", "canonical": "Christian", "tournaments": ["https://challonge.com/tj79jpnp"] }
+      ],
+      "default": { "id": "christian", "canonical": "Christian" }
     }
   ],
   "_hidden_example": "Raw names listed here are dropped entirely: matches involving them are skipped (not counted as a win/loss for either side), and they never appear as a player.",
-  "hidden": ["Bye", "Bye1", "Bye2", "D1", "D2", "D3", "nobody", "WALK ON 1", "WALK ON 2", "WALK ON 3", "WALK ON 4", "WALK ON 5", "WalkOn"]
+  "hidden": ["Bye", "Bye1", "Bye2", "D1", "D2", "D3", "nobody", "WALK ON 1", "WALK ON 2", "WALK ON 3", "WALK ON 4", "WALK ON 5", "WalkOn", "Holder1", "Holder2", "Holder3", "Holder4"]
 }

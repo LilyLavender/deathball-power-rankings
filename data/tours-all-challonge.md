@@ -124,3 +124,5 @@ https://challonge.com/amt63j4j
 https://challonge.com/uddeathball
 https://challonge.com/MNgatefairDeathball
 https://challonge.com/w1bik1bm
+https://challonge.com/tj79jpnp     
+https://challonge.com/KidsDeathball
