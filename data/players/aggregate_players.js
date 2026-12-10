@@ -1498,6 +1498,42 @@ function buildStandings(t) {
   return withRecord(rankByEliminationOrder(canonicalMatches, canonicalNames));
 }
 
+// Dropping hidden placeholder entrants (see the hidden-name filter in main)
+// can empty a whole round: an organizer who pads the top seeds with
+// placeholders ("Holder1".."Holder4" at Trial Abilene 2026) produces a
+// winners round 2 and a losers round 1 made of nothing but placeholder
+// matches. Left as a gap, the surviving rounds keep their original numbers
+// (winners 1, 3, 4), which no longer line up with the bracket size
+// build_bracket.js derives from the real entrants -- it then looks for the
+// winners final one round too early, finds no champion, and files the grand
+// final under the winners bracket. A round nobody real played in never
+// happened, so later rounds on the same side slide down to close the gap.
+// `before` is the tournament's match list prior to the hidden filter. Sides
+// are tracked per stage group; the grand final is numbered as a positive
+// round past the winners final, so it shifts along with the winners side.
+function closeVacatedRounds(t, before) {
+  const sideKey = (m) => `${m.groupId != null ? m.groupId : ''}|${m.round < 0 ? 'L' : 'W'}`;
+  const hasRound = (m) => m.round != null && m.round !== 0;
+  const kept = new Set(t.matches.filter(hasRound).map((m) => `${sideKey(m)}|${m.round}`));
+  const vacated = new Map(); // side key -> vacated round magnitudes
+  for (const m of before) {
+    if (!hasRound(m) || kept.has(`${sideKey(m)}|${m.round}`)) continue;
+    if (!vacated.has(sideKey(m))) vacated.set(sideKey(m), new Set());
+    vacated.get(sideKey(m)).add(Math.abs(m.round));
+  }
+  if (vacated.size === 0) return;
+  const shifted = (m) => {
+    if (!hasRound(m)) return m;
+    const gone = vacated.get(sideKey(m));
+    if (!gone) return m;
+    const mag = Math.abs(m.round);
+    const drop = [...gone].filter((r) => r < mag).length;
+    return drop ? { ...m, round: Math.sign(m.round) * (mag - drop) } : m;
+  };
+  t.matches = t.matches.map(shifted);
+  if (t.pendingMatches) t.pendingMatches = t.pendingMatches.map(shifted);
+}
+
 // Groups a tournament's matches by round for bracket display, ordered
 // Winners Round 1..N then Losers Round 1..N (negative round = losers side).
 function buildRoundGroups(t) {
@@ -4602,10 +4638,12 @@ async function main() {
   // match involving one, and drop them from the participant roster so they
   // never show up in standings or the round-robin crosstable either.
   for (const t of allTournaments) {
+    const before = t.matches;
     t.matches = t.matches.filter((m) =>
       !hiddenNames.has(normName(m.winnerName).toLowerCase()) &&
       !hiddenNames.has(normName(m.loserName).toLowerCase()));
     t.participantList = t.participantList.filter((p) => !hiddenNames.has(normName(p.name).toLowerCase()));
+    if (t.matches.length !== before.length) closeVacatedRounds(t, before);
   }
 
   for (const t of allTournaments) {
