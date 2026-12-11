@@ -126,3 +126,11 @@ https://challonge.com/MNgatefairDeathball
 https://challonge.com/w1bik1bm
 https://challonge.com/tj79jpnp     
 https://challonge.com/KidsDeathball
+https://challonge.com/m9hyv4sp
+https://challonge.com/wewl4omg
+https://challonge.com/aal80uxn
+https://challonge.com/vj4j2ule
+https://challonge.com/DBBAUHAUS
+https://challonge.com/DBBAUHAUS2
+https://challonge.com/q8jmckpg
+

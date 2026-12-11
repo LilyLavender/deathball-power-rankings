@@ -133,7 +133,7 @@
     "https://www.start.gg/tournament/io-4player-deathball-cab/events/4-player-tournament/brackets/2371889/3422948/overview": { "name": "Inaugural 4 Player @ I/O", "city": "Madison", "state": "WI", "location": "I/O Arcade Bar" },
     "https://challonge.com/matsuricondb1": { "city": "Columbus", "state": "OH", "location": "Matsuricon" },
     "https://challonge.com/matsuricondb2": { "name": "Matsuricon 2026 DeathBall 2v2", "city": "Columbus", "state": "OH", "location": "Matsuricon" },
-    "https://challonge.com/amt63j4j": { "name": "Final Denton DeathBall 09/10", "date": "2026-09-10", "city": "Denton", "state": "TX" },
+    "https://challonge.com/amt63j4j": { "name": "Final Denton DeathBall 09/10", "date": "2026-09-10", "city": "Denton", "state": "TX", "location": "Free Play" },
     "https://www.start.gg/tournament/detroit-slam-dance-ii-electric-snake-boogaloo/events/deathball/brackets/2397524/3456218/overview": { "date": "2026-09-13", "city": "Warren", "state": "MI", "location": "Detroit Slam Dance" },
     "https://challonge.com/w1bik1bm": { "date": "2018-07-23", "city": "Minneapolis", "state": "MN", "location": "Up-Down" },
     "https://challonge.com/MNgatefairDeathball": { "name": "MN Gate Fair 2018", "city": "Minneapolis", "state": "MN", "location": "Up-Down" },
@@ -141,6 +141,15 @@
     "https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-singles-1v1/brackets/2420681/3486393/overview": { "name": "Psychic Drive Arcade Tournaments @Youma2026 (1v1)", "city": "Detroit", "state": "MI", "location": "Youmacon" },
     "https://www.start.gg/tournament/psychic-drive-arcade-tournaments-youmacon-2026/events/deathball-doubles-2v2-sign-up-on-site-with-to/brackets/2420683/3486395/overview": { "name": "Psychic Drive Arcade Tournaments @Youma2026 (2v2)", "date": "2026-10-31", "city": "Detroit", "state": "MI", "location": "Youmacon" },
     "https://challonge.com/KidsDeathball": { "state": "TX", "location": "Free Play" },
-    "https://challonge.com/tj79jpnp": { "name": "Trial Abilene Tournament!", "date": "2026-11-14", "city": "Abilene", "state": "TX", "location": "Free Play" }
+    "https://challonge.com/tj79jpnp": { "name": "Trial Abilene Tournament!", "date": "2026-11-14", "city": "Abilene", "state": "TX", "location": "Free Play" },
+    "https://challonge.com/DBBAUHAUS2": { "name": "DeathBall Bauhaus 2", "city": "Minneapolis", "state": "MN", "location": "Bauhaus Brew Labs" },
+    "https://challonge.com/DBBAUHAUS": { "name": "DeathBall Bauhaus", "date": "2019-04-26", "city": "Minneapolis", "state": "MN", "location": "Bauhaus Brew Labs" },
+    "https://challonge.com/q8jmckpg": { "city": "Minneapolis", "state": "MN" },
+    "https://challonge.com/m9hyv4sp": { "name": "Final Denton DeathBall 09/10 Reset", "date": "2026-09-10", "city": "Denton", "state": "TX", "location": "Free Play" },
+    "https://challonge.com/wewl4omg": { "name": "DeathBall 2026-11-12", "city": "Denton", "state": "TX", "location": "Free Play" },
+    "https://challonge.com/aal80uxn": { "name": "Monthly DeathBall 2026-10-08", "date": "2026-10-08", "city": "Denton", "state": "TX", "location": "Free Play" },
+    "https://challonge.com/vj4j2ule": { "name": "DeathBall 2026-12-10", "city": "Denton", "state": "TX", "location": "Free Play" },
+    "https://www.start.gg/tournament/deathball-leaderboard-shad-1/event/deathball-1v1-bracket/brackets/2186354/3179472/overview": { "name": "Leaderboard Shad #1", "date": "2026-01-25", "city": "Jacksonville", "state": "FL", "location": "Leaderboard Shad" },
+    "https://www.start.gg/tournament/deathball-leaderboard-shad-2/event/deathball-1v1-bracket/brackets/2192567/3188246/overview": { "name": "Leaderboard Shad #2", "date": "2026-02-01", "city": "Jacksonville", "state": "FL", "location": "Leaderboard Shad" }
   }
 }

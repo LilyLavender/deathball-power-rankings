@@ -1,0 +1,12 @@
+Match Identifier,Top Player Prefix,Top Player Name,Top Player Stocks,Top Player Character,Top Player Character IDs,Top Player DQ,Bottom Player Prefix,Bottom Player Name,Bottom Player Stocks,Bottom Player Character,Bottom Player Character IDs,Bottom Player DQ
+A,,Matt C,2,,,false,,Jack J,1,,,false
+B,,Kevin S,2,,,false,,Ashleigh C,0,,,false
+C,,Taylor C,2,,,false,,Matt C,1,,,false
+D,,Alex Z,2,,,false,,Kevin S,0,,,false
+E,,Taylor C,,,,false,,Alex Z,,,,false
+H,,Kevin S,1,,,false,,Jack J,2,,,false
+I,,Matt C,2,,,false,,Ashleigh C,0,,,false
+J,,Jack J,2,,,false,,Matt C,1,,,false
+K,,,,,,false,,Jack J,,,,false
+F,,,,,,false,,,,,,false
+G,,,,,,false,,,,,,false

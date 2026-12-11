@@ -15144,5 +15144,806 @@
     "games": null
    }
   ]
+ },
+ "https://www.start.gg/tournament/deathball-leaderboard-shad-1/event/deathball-1v1-bracket/brackets/2186354/3179472/overview": {
+  "url": "https://www.start.gg/tournament/deathball-leaderboard-shad-1/event/deathball-1v1-bracket/brackets/2186354/3179472/overview",
+  "event_id": 1546344,
+  "tournament_id": 873883,
+  "fetched_at": "2026-12-11T21:42:32.211Z",
+  "tournament": {
+   "id": 873883,
+   "name": "DeathBall @ LeaderBoard Shad #1",
+   "startAt": 1769389200,
+   "city": "Jacksonville",
+   "addrState": "FL"
+  },
+  "event": {
+   "id": 1546344,
+   "name": "DeathBall 1v1 Bracket"
+  },
+  "entrants": [
+   {
+    "id": 22440043,
+    "name": "Fernando",
+    "participants": [
+     {
+      "id": 20632898,
+      "gamerTag": "Fernando",
+      "prefix": null
+     }
+    ],
+    "seeds": [
+     {
+      "seedNum": 4,
+      "phaseGroup": {
+       "id": 3179472
+      }
+     }
+    ]
+   },
+   {
+    "id": 22440044,
+    "name": "Austin",
+    "participants": [
+     {
+      "id": 20632899,
+      "gamerTag": "Austin",
+      "prefix": null
+     }
+    ],
+    "seeds": [
+     {
+      "seedNum": 2,
+      "phaseGroup": {
+       "id": 3179472
+      }
+     }
+    ]
+   },
+   {
+    "id": 22440045,
+    "name": "Ty",
+    "participants": [
+     {
+      "id": 20632900,
+      "gamerTag": "Ty",
+      "prefix": null
+     }
+    ],
+    "seeds": [
+     {
+      "seedNum": 1,
+      "phaseGroup": {
+       "id": 3179472
+      }
+     }
+    ]
+   },
+   {
+    "id": 22440040,
+    "name": "Dylon",
+    "participants": [
+     {
+      "id": 20632895,
+      "gamerTag": "Dylon",
+      "prefix": null
+     }
+    ],
+    "seeds": [
+     {
+      "seedNum": 6,
+      "phaseGroup": {
+       "id": 3179472
+      }
+     }
+    ]
+   },
+   {
+    "id": 22440041,
+    "name": "Brandon",
+    "participants": [
+     {
+      "id": 20632896,
+      "gamerTag": "Brandon",
+      "prefix": null
+     }
+    ],
+    "seeds": [
+     {
+      "seedNum": 5,
+      "phaseGroup": {
+       "id": 3179472
+      }
+     }
+    ]
+   },
+   {
+    "id": 22440042,
+    "name": "Amelia",
+    "participants": [
+     {
+      "id": 20632897,
+      "gamerTag": "Amelia",
+      "prefix": null
+     }
+    ],
+    "seeds": [
+     {
+      "seedNum": 3,
+      "phaseGroup": {
+       "id": 3179472
+      }
+     }
+    ]
+   }
+  ],
+  "sets": [
+   {
+    "id": 98618574,
+    "identifier": "F",
+    "round": 4,
+    "winnerId": 22440044,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440041
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440044
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 3
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98618575,
+    "identifier": "G",
+    "round": 4,
+    "winnerId": 22440044,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440044
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 3
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440041
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98618573,
+    "identifier": "E",
+    "round": 3,
+    "winnerId": 22440041,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440041
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 3
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440040
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 1
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98618589,
+    "identifier": "K",
+    "round": -6,
+    "winnerId": 22440044,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440040
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440044
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 3
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98618588,
+    "identifier": "J",
+    "round": -5,
+    "winnerId": 22440044,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440044
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440042
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98618571,
+    "identifier": "C",
+    "round": 2,
+    "winnerId": 22440041,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440045
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440041
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98618572,
+    "identifier": "D",
+    "round": 2,
+    "winnerId": 22440040,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440044
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440040
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98618586,
+    "identifier": "H",
+    "round": -4,
+    "winnerId": 22440044,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440044
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440043
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98618587,
+    "identifier": "I",
+    "round": -4,
+    "winnerId": 22440042,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440045
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440042
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98618568,
+    "identifier": "A",
+    "round": 1,
+    "winnerId": 22440041,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440043
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440041
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98618570,
+    "identifier": "B",
+    "round": 1,
+    "winnerId": 22440040,
+    "phaseGroup": {
+     "id": 3179472,
+     "displayIdentifier": "1",
+     "bracketType": "DOUBLE_ELIMINATION",
+     "phase": {
+      "id": 2186354,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22440042
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22440040
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   }
+  ]
+ },
+ "https://www.start.gg/tournament/deathball-leaderboard-shad-2/event/deathball-1v1-bracket/brackets/2192567/3188246/overview": {
+  "url": "https://www.start.gg/tournament/deathball-leaderboard-shad-2/event/deathball-1v1-bracket/brackets/2192567/3188246/overview",
+  "event_id": 1551312,
+  "tournament_id": 876442,
+  "fetched_at": "2026-12-11T21:42:32.789Z",
+  "tournament": {
+   "id": 876442,
+   "name": "DeathBall @ LeaderBoard Shad #2",
+   "startAt": 1769994000,
+   "city": "Jacksonville",
+   "addrState": "FL"
+  },
+  "event": {
+   "id": 1551312,
+   "name": "DeathBall 1v1 Bracket"
+  },
+  "entrants": [
+   {
+    "id": 22502299,
+    "name": "Jordan",
+    "participants": [
+     {
+      "id": 20687341,
+      "gamerTag": "Jordan",
+      "prefix": null
+     }
+    ],
+    "seeds": [
+     {
+      "seedNum": 3,
+      "phaseGroup": {
+       "id": 3188246
+      }
+     }
+    ]
+   },
+   {
+    "id": 22502298,
+    "name": "Jack",
+    "participants": [
+     {
+      "id": 20687340,
+      "gamerTag": "Jack",
+      "prefix": null
+     }
+    ],
+    "seeds": [
+     {
+      "seedNum": 2,
+      "phaseGroup": {
+       "id": 3188246
+      }
+     }
+    ]
+   },
+   {
+    "id": 22502201,
+    "name": "Phi",
+    "participants": [
+     {
+      "id": 20687255,
+      "gamerTag": "Phi",
+      "prefix": ""
+     }
+    ],
+    "seeds": [
+     {
+      "seedNum": 1,
+      "phaseGroup": {
+       "id": 3188246
+      }
+     }
+    ]
+   }
+  ],
+  "sets": [
+   {
+    "id": 98898281,
+    "identifier": "C",
+    "round": 3,
+    "winnerId": 22502201,
+    "phaseGroup": {
+     "id": 3188246,
+     "displayIdentifier": "1",
+     "bracketType": "ROUND_ROBIN",
+     "phase": {
+      "id": 2192567,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22502201
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22502298
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98898280,
+    "identifier": "B",
+    "round": 2,
+    "winnerId": 22502201,
+    "phaseGroup": {
+     "id": 3188246,
+     "displayIdentifier": "1",
+     "bracketType": "ROUND_ROBIN",
+     "phase": {
+      "id": 2192567,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22502201
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22502299
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 0
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   },
+   {
+    "id": 98898279,
+    "identifier": "A",
+    "round": 1,
+    "winnerId": 22502299,
+    "phaseGroup": {
+     "id": 3188246,
+     "displayIdentifier": "1",
+     "bracketType": "ROUND_ROBIN",
+     "phase": {
+      "id": 2192567,
+      "name": "Bracket"
+     }
+    },
+    "slots": [
+     {
+      "entrant": {
+       "id": 22502298
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 1
+        }
+       }
+      }
+     },
+     {
+      "entrant": {
+       "id": 22502299
+      },
+      "standing": {
+       "stats": {
+        "score": {
+         "value": 2
+        }
+       }
+      }
+     }
+    ],
+    "games": null
+   }
+  ]
  }
 }

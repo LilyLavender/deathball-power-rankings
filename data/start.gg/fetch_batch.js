@@ -40,7 +40,7 @@ if (!apiKey) {
   process.exit(1);
 }
 
-const urlPattern = /^https:\/\/(?:www\.)?start\.gg\/tournament\/([\w-]+)\/events\/([\w-]+)\//;
+const urlPattern = /^https:\/\/(?:www\.)?start\.gg\/tournament\/([\w-]+)\/events?\/([\w-]+)\//;
 
 function parseUrl(url) {
   const match = url.match(urlPattern);

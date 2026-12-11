@@ -119,6 +119,10 @@ function orderRoundForNext(currentMatches, nextMatches) {
 }
 
 async function buildBracketData(t) {
+  // A round-robin/swiss stage has no bracket to draw, whatever the source.
+  // start.gg carries no tournament-level type, so without this an all-pool
+  // start.gg event fell through to the single-elimination branch below.
+  if (t.tournamentType === 'round robin' || t.tournamentType === 'swiss') return null;
   const isDoubleElim = t.source === 'Challonge'
     ? t.tournamentType === 'double elimination'
     : t.matches.some((m) => m.round != null && m.round < 0);

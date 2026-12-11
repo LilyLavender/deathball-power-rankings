@@ -61,8 +61,7 @@
     { "names": ["Sety", "BigSkaFan"], "canonical": "Sety" },
     { "names": ["Francis S", "Francis"], "canonical": "Francis S" },
     { "names": ["greggoblin"], "canonical": "greggoblin", "id": "greg-recent" },
-    { "names": ["HS Bryan"], "canonical": "Bryan", "id": "bryan-free-play" },
-    { "names": ["Bryan M", "#1TechBryan"], "canonical": "Bryan M", "id": "bryan-2024-2026" },
+    { "names": ["Bryan M", "#1TechBryan", "HS Bryan"], "canonical": "Bryan M", "id": "bryan-2024-2026" },
     { "names": ["Jake Lawall", "jake"], "canonical": "Jake Lawall" },
     { "names": ["James Matthews"], "canonical": "James Matthews", "id": "james-freeplay" },
     { "names": ["Jaq3", "Jaq"], "canonical": "Jaq3" },
@@ -117,10 +116,15 @@
     { "names": ["LilyLambda", "Lily"], "canonical": "LilyLambda" },
     { "names": ["Con", "Connor"], "canonical": "Con" },
     { "names": ["Ryan", "Ryan rismon"], "canonical": "Ryan", "id": "ryan-deathball" },
-    { "names": ["Kevan S", "Kevan!"], "canonical": "Kevan S", "id": "kevan-deathball-combined" },
+    { "names": ["Kevan S", "Kevan!", "Kevin S"], "canonical": "Kevan S", "id": "kevan-deathball-combined" },
     { "names": ["zachaction", "Zack"], "canonical": "zachaction" },
     { "names": ["Alex Jaspersen", "Alex J"], "canonical": "Alex Jaspersen" },
-    { "names": ["Sadclown64", "SadClown"], "canonical": "Sadclown64" }
+    { "names": ["Sadclown64", "SadClown"], "canonical": "Sadclown64" },
+    { "names": ["Phi"], "canonical": "Phi", "id": "gabe-1126-24" },
+    { "names": ["Taylor", "Taylor C"], "canonical": "Taylor C", "id": "taylor-jul-2018" },
+    { "names": ["Jack J", "Jack J."], "canonical": "Jack J" },
+    { "names": ["Kirt", "Kurt"], "canonical": "Kirt" },
+    { "names": ["Matt", "Matt H"], "canonical": "Matt", "id": "matt-sep-2026" }
   ],
   "_splits_example": "Use when one name has been used by more than one distinct person (e.g. \"Chris\" in TX and \"Chris\" in FL). `tournaments` is a list of tournament URLs (the same keys used in challonge/tournaments.json and start.gg/tournaments.json) that belong to that specific person. Each resolution (and the optional `default`, used for any tournament not listed under a resolution) needs its own unique `id` — `canonical` can repeat the same display name across resolutions, since `id` is what actually keeps them separate. Example: { \"name\": \"Chris\", \"resolutions\": [ { \"id\": \"chris-tx\", \"canonical\": \"Chris\", \"tournaments\": [\"https://challonge.com/dbcha20190430\"] }, { \"id\": \"chris-fl\", \"canonical\": \"Chris\", \"tournaments\": [\"https://www.start.gg/tournament/deathball-leaderboard-shad-4/events/deathball-1v1-bracket/brackets/2212670/3213841/overview\"] } ], \"default\": { \"id\": \"chris-unresolved\", \"canonical\": \"Chris\" } }",
   "splits": [
@@ -176,7 +180,7 @@
       "name": "Brandon",
       "resolutions": [
         { "id": "brandon-camp-deathball", "canonical": "Brandon", "tournaments": ["https://challonge.com/CampDB"] },
-        { "id": "brandon-deathball-11-05-24", "canonical": "Brandon", "tournaments": ["https://challonge.com/bxlwhrkw"] }
+        { "id": "brandon-deathball-11-05-24", "canonical": "Brandon", "tournaments": ["https://challonge.com/bxlwhrkw", "https://www.start.gg/tournament/deathball-leaderboard-shad-1/event/deathball-1v1-bracket/brackets/2186354/3179472/overview"] }
       ]
     },
     {
@@ -198,8 +202,7 @@
     {
       "name": "Bryan",
       "resolutions": [
-        { "id": "bryan-free-play", "canonical": "Bryan", "tournaments": ["https://fpaplayers.challonge.com/cusnp6yj"] },
-        { "id": "bryan-2024-2026", "canonical": "Bryan M", "tournaments": ["https://challonge.com/w31sc2d1", "https://challonge.com/8m265y1c", "https://challonge.com/4afozcud", "https://challonge.com/9yxjnhn", "https://challonge.com/amt63j4j"] }
+        { "id": "bryan-2024-2026", "canonical": "Bryan M", "tournaments": ["https://fpaplayers.challonge.com/cusnp6yj", "https://challonge.com/w31sc2d1", "https://challonge.com/8m265y1c", "https://challonge.com/4afozcud", "https://challonge.com/9yxjnhn", "https://challonge.com/amt63j4j", "https://challonge.com/m9hyv4sp", "https://challonge.com/wewl4omg"] }
       ]
     },
     {
@@ -297,7 +300,7 @@
       "name": "gabe",
       "resolutions": [
         { "id": "gabe-free-play", "canonical": "Gabe", "tournaments": ["https://fpaplayers.challonge.com/piz5qqo5"] },
-        { "id": "gabe-1126-24", "canonical": "Gabe", "tournaments": ["https://challonge.com/5a9f6xwe"] }
+        { "id": "gabe-1126-24", "canonical": "Phi", "tournaments": ["https://challonge.com/5a9f6xwe"] }
       ]
     },
     {
@@ -341,7 +344,7 @@
       "resolutions": [
         { "id": "jordan-freeplay", "canonical": "Jordan", "tournaments": ["https://fpaplayers.challonge.com/paiq649r", "https://fpaplayers.challonge.com/sjcdrupw", "https://fpaplayers.challonge.com/9pafceez"] },
         { "id": "jordan-dfw-2025", "canonical": "Jordan", "tournaments": ["https://challonge.com/hhs16meh", "https://challonge.com/napw4zzb", "https://challonge.com/w31sc2d1", "https://challonge.com/9yxjnhn"] },
-        { "id": "jordan-dbjax5", "canonical": "Jordan", "tournaments": ["https://challonge.com/9eis0ou0", "https://challonge.com/dbjax"] }
+        { "id": "jordan-dbjax5", "canonical": "Jordan", "tournaments": ["https://challonge.com/9eis0ou0", "https://challonge.com/dbjax", "https://www.start.gg/tournament/deathball-leaderboard-shad-2/event/deathball-1v1-bracket/brackets/2192567/3188246/overview"] }
       ]
     },
     {
@@ -378,7 +381,8 @@
         { "id": "logan-1105-24", "canonical": "Logan", "tournaments": ["https://challonge.com/bxlwhrkw"] },
         { "id": "logan-2019-league", "canonical": "Logan", "tournaments": ["https://challonge.com/dbcha20190430", "https://challonge.com/dbcha20190507", "https://challonge.com/dbcha20190521", "https://challonge.com/dbcha20191106"] },
         { "id": "logan-shad4", "canonical": "Logan", "tournaments": ["https://www.start.gg/tournament/deathball-leaderboard-shad-4/events/deathball-1v1-bracket/brackets/2212670/3213841/overview"] },
-        { "id": "logan brewer", "canonical": "Logan Brewer", "tournaments": ["https://challonge.com/qc26deathball2"] }
+        { "id": "logan brewer", "canonical": "Logan Brewer", "tournaments": ["https://challonge.com/qc26deathball2"] },
+        { "id": "logan-nov-2026", "canonical": "Logan", "tournaments": ["https://challonge.com/wewl4omg"] }
       ]
     },
     {
@@ -395,7 +399,7 @@
         { "id": "matt-free-play", "canonical": "Matt", "tournaments": ["https://fpaplayers.challonge.com/l2xp49u5", "https://fpaplayers.challonge.com/cjyk76li"] },
         { "id": "matt-may-july-2019", "canonical": "Matthew", "tournaments": ["https://challonge.com/dbcha20190430", "https://challonge.com/dbcha20190514", "https://challonge.com/dbcha20190724"] },
         { "id": "matt-dbjax5", "canonical": "Matt", "tournaments": ["https://challonge.com/9eis0ou0"] },
-        { "id": "matt-sep-2026", "canonical": "Matt", "tournaments": ["https://challonge.com/amt63j4j"] }
+        { "id": "matt-sep-2026", "canonical": "Matt", "tournaments": ["https://challonge.com/amt63j4j", "https://challonge.com/m9hyv4sp"] }
       ]
     },
     {
@@ -445,14 +449,13 @@
         { "id": "sam-gdc", "canonical": "Sam", "tournaments": ["https://challonge.com/dbgdc"] },
         { "id": "sam-shad5", "canonical": "Sam", "tournaments": ["https://www.start.gg/tournament/deathball-leaderboard-shad-5/events/deathball-1v1-bracket/brackets/2216798/3218890/overview"] },
         { "id": "samueljh", "canonical": "SamuelJH", "tournaments": ["https://challonge.com/fb7fg5mo"] },
-        { "id": "sam-sep-2026", "canonical": "Sam", "tournaments": ["https://challonge.com/amt63j4j"] }
+        { "id": "sam-sep-2026", "canonical": "Sam", "tournaments": ["https://challonge.com/amt63j4j", "https://challonge.com/m9hyv4sp"] }
       ]
     },
     {
       "name": "Seth",
       "resolutions": [
-        { "id": "seth-early", "canonical": "Seth", "tournaments": ["https://challonge.com/mo1bgwxd", "https://challonge.com/hywcea1u"] },
-        { "id": "seth-recent", "canonical": "Seth", "tournaments": ["https://challonge.com/w31sc2d1", "https://challonge.com/9yxjnhn"] }
+        { "id": "seth-recent", "canonical": "Seth", "tournaments": ["https://challonge.com/mo1bgwxd", "https://challonge.com/hywcea1u", "https://challonge.com/w31sc2d1", "https://challonge.com/9yxjnhn", "https://challonge.com/wewl4omg"] }
       ]
     },
     {
@@ -487,7 +490,8 @@
     {
       "name": "Joshua",
       "resolutions": [
-        { "id": "joshua-aug-2026", "canonical": "Joshua", "tournaments": ["https://challonge.com/qc26deathball2"] }
+        { "id": "joshua-aug-2026", "canonical": "Joshua", "tournaments": ["https://challonge.com/qc26deathball2"] },
+        { "id": "joshua-sep-2026", "canonical": "Joshua", "tournaments": ["https://challonge.com/m9hyv4sp"] }
       ],
       "default": { "id": "joshua", "canonical": "Joshua" }
     },
@@ -522,7 +526,8 @@
     {
       "name": "Ty",
       "resolutions": [
-        { "id": "ty-aug-2026", "canonical": "Ty", "tournaments": ["https://www.start.gg/tournament/io-4player-deathball-cab/events/4-player-tournament/brackets/2371889/3422948/overview"] }
+        { "id": "ty-aug-2026", "canonical": "Ty", "tournaments": ["https://www.start.gg/tournament/io-4player-deathball-cab/events/4-player-tournament/brackets/2371889/3422948/overview"] },
+        { "id": "ty", "canonical": "Ty", "tournaments": ["https://www.start.gg/tournament/deathball-leaderboard-shad-1/event/deathball-1v1-bracket/brackets/2186354/3179472/overview"] }
       ],
       "default": { "id": "ty", "canonical": "Ty" }
     },
@@ -552,7 +557,7 @@
       "name": "Taylor",
       "resolutions": [
         { "id": "taylor-sep-2026", "canonical": "Taylor", "tournaments": ["https://challonge.com/matsuricondb2"] },
-        { "id": "taylor-jul-2018", "canonical": "Taylor", "tournaments": ["https://challonge.com/w1bik1bm", "https://challonge.com/uddeathball"] }
+        { "id": "taylor-jul-2018", "canonical": "Taylor C", "tournaments": ["https://challonge.com/w1bik1bm", "https://challonge.com/uddeathball"] }
       ],
       "default": { "id": "taylor", "canonical": "Taylor" }
     },
@@ -567,7 +572,7 @@
     {
       "name": "Nate",
       "resolutions": [
-        { "id": "nate-sep-2026", "canonical": "Nate", "tournaments": ["https://challonge.com/amt63j4j"] }
+        { "id": "nate-sep-2026", "canonical": "Nate", "tournaments": ["https://challonge.com/amt63j4j", "https://challonge.com/m9hyv4sp"] }
       ],
       "default": { "id": "nate", "canonical": "nate" }
     },
@@ -582,7 +587,8 @@
       "name": "Jack",
       "resolutions": [
         { "id": "jack j", "canonical": "Jack J", "tournaments": ["https://challonge.com/uddeathball"] },
-        { "id": "jack-jun-2025", "canonical": "Jack", "tournaments": ["https://challonge.com/KidsDeathball"] }
+        { "id": "jack-jun-2025", "canonical": "Jack", "tournaments": ["https://challonge.com/KidsDeathball"] },
+        { "id": "jack-feb-2026", "canonical": "Jack", "tournaments": ["https://www.start.gg/tournament/deathball-leaderboard-shad-2/event/deathball-1v1-bracket/brackets/2192567/3188246/overview"] }
       ],
       "default": { "id": "jack", "canonical": "jack" }
     },
@@ -623,9 +629,7 @@
     },
     {
       "name": "Ethan",
-      "resolutions": [
-        { "id": "ethan-nov-2026", "canonical": "Ethan", "tournaments": ["https://challonge.com/tj79jpnp"] }
-      ],
+      "resolutions": [],
       "default": { "id": "slicefury", "canonical": "SliceFury" }
     },
     {
@@ -634,6 +638,20 @@
         { "id": "christian-nov-2026", "canonical": "Christian", "tournaments": ["https://challonge.com/tj79jpnp"] }
       ],
       "default": { "id": "christian", "canonical": "Christian" }
+    },
+    {
+      "name": "Madison",
+      "resolutions": [
+        { "id": "madison-sep-2019", "canonical": "Madison", "tournaments": ["https://challonge.com/q8jmckpg"] }
+      ],
+      "default": { "id": "madison", "canonical": "Madison" }
+    },
+    {
+      "name": "Amelia",
+      "resolutions": [
+        { "id": "amelia-jan-2026", "canonical": "Amelia", "tournaments": ["https://www.start.gg/tournament/deathball-leaderboard-shad-1/event/deathball-1v1-bracket/brackets/2186354/3179472/overview"] }
+      ],
+      "default": { "id": "amelia", "canonical": "Amelia" }
     }
   ],
   "_hidden_example": "Raw names listed here are dropped entirely: matches involving them are skipped (not counted as a win/loss for either side), and they never appear as a player.",

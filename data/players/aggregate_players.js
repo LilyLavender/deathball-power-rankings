@@ -998,7 +998,12 @@ function collectStartgg() {
       participants: rec.entrants.length,
       matchCount: matches.length,
       source: 'start.gg',
-      tournamentType: null,
+      // start.gg has no tournament-level format. When every set sits in a
+      // round-robin (or swiss) phase group the event is that format outright,
+      // so say so -- otherwise the single-stage path treats it as a bracket.
+      tournamentType: matches.length && matches.every((m) => m.groupBracketType) && new Set(matches.map((m) => m.groupBracketType)).size === 1
+        ? matches[0].groupBracketType
+        : null,
       isDoubles: isDoublesTournament(url),
       participantList,
       matches,
@@ -1591,6 +1596,17 @@ function buildCrosstable(t, standings) {
       else if (canon(m.winnerName) === b) winsB++;
     }
     const label = winsA > winsB ? 'W' : winsA < winsB ? 'L' : 'D';
+    // A pair that met once shows that match's own score (2-1) when the
+    // source tracked one. Several meetings, a DQ, or an untracked 0-0 fall
+    // back to the head-to-head match count.
+    if (matches.length === 1) {
+      const m = matches[0];
+      const tracked = !m.isDQ && m.winnerSets != null && m.loserSets != null && (m.winnerSets > 0 || m.loserSets > 0);
+      if (tracked) {
+        const aWon = canon(m.winnerName) === a;
+        return { label, title: aWon ? `${m.winnerSets}-${m.loserSets}` : `${m.loserSets}-${m.winnerSets}` };
+      }
+    }
     return { label, title: `${winsA}-${winsB}` };
   }
 

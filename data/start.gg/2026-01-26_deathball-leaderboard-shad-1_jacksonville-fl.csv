@@ -1,0 +1,12 @@
+Match Identifier,Top Player Prefix,Top Player Name,Top Player Stocks,Top Player Character,Top Player Character IDs,Top Player DQ,Bottom Player Prefix,Bottom Player Name,Bottom Player Stocks,Bottom Player Character,Bottom Player Character IDs,Bottom Player DQ
+F,,Brandon,0,,,false,,Austin,3,,,false
+G,,Austin,3,,,false,,Brandon,0,,,false
+E,,Brandon,3,,,false,,Dylon,1,,,false
+K,,Dylon,2,,,false,,Austin,3,,,false
+J,,Austin,2,,,false,,Amelia,0,,,false
+C,,Ty,0,,,false,,Brandon,2,,,false
+D,,Austin,0,,,false,,Dylon,2,,,false
+H,,Austin,2,,,false,,Fernando,0,,,false
+I,,Ty,0,,,false,,Amelia,2,,,false
+A,,Fernando,0,,,false,,Brandon,2,,,false
+B,,Amelia,0,,,false,,Dylon,2,,,false

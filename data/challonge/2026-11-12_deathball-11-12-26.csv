@@ -1,0 +1,19 @@
+Match Identifier,Top Player Prefix,Top Player Name,Top Player Stocks,Top Player Character,Top Player Character IDs,Top Player DQ,Bottom Player Prefix,Bottom Player Name,Bottom Player Stocks,Bottom Player Character,Bottom Player Character IDs,Bottom Player DQ
+A,,spoom,1,,,false,,Kurt,0,,,false
+B,,Bryan,0,,,false,,Matt H,1,,,false
+C,,Seth,1,,,false,,spoom,0,,,false
+D,,Nick S,0,,,false,,Truitt,1,,,false
+E,,Crystal,0,,,false,,Matt H,1,,,false
+F,,Kylie,1,,,false,,Logan,0,,,false
+G,,Seth,1,,,false,,Truitt,0,,,false
+H,,Matt H,0,,,false,,Kylie,1,,,false
+I,,Seth,1,,,false,,Kylie,0,,,false
+L,,Logan,1,,,false,,Kurt,0,,,false
+M,,Nick S,1,,,false,,Bryan,0,,,false
+N,,Crystal,0,,,false,,Logan,1,,,false
+O,,spoom,0,,,false,,Nick S,1,,,false
+P,,Truitt,0,,,false,,Logan,1,,,false
+Q,,Matt H,1,,,false,,Nick S,0,,,false
+R,,Logan,1,,,false,,Matt H,0,,,false
+S,,Kylie,0,,,false,,Logan,1,,,false
+J,,Seth,1,,,false,,Logan,0,,,false

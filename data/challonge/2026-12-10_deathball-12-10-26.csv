@@ -1,0 +1,12 @@
+Match Identifier,Top Player Prefix,Top Player Name,Top Player Stocks,Top Player Character,Top Player Character IDs,Top Player DQ,Bottom Player Prefix,Bottom Player Name,Bottom Player Stocks,Bottom Player Character,Bottom Player Character IDs,Bottom Player DQ
+A,,Spoom,0,,,false,,Fiona,1,,,false
+B,,Stabby,1,,,false,,Player +1,0,,,false
+C,,Ethan,1,,,false,,Fiona,0,,,false
+D,,Santa,1,,,false,,Stabby,0,,,false
+E,,Ethan,0,,,false,,Santa,1,,,false
+H,,Stabby,0,,,false,,Spoom,1,,,false
+I,,Fiona,1,,,false,,Player +1,0,,,false
+J,,Spoom,1,,,false,,Fiona,0,,,false
+K,,Ethan,1,,,false,,Spoom,0,,,false
+F,,Santa,0,,,false,,Ethan,1,,,false
+G,,Ethan,0,,,false,,Santa,1,,,false
